@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://star-8kq.pages.dev/sitemap.xml
